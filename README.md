@@ -1,0 +1,3 @@
+- Ajustar a duplicação de personagens nos cards (não duplicam no banco);
+- Adicionar a opção de salvar por AJAX (type='button');
+- Estilizar página.
